@@ -14,12 +14,12 @@ Berikut adalah beberapa tangkapan layar dari aplikasi ini:
 <!-- Sisipkan screenshot halaman login versi manual di sini. Jika Anda memiliki dua versi manual (dasar dan kreatif), Anda bisa menampilkan keduanya atau memilih salah satu. Contoh: -->
 ![Screenshot Login Page Manual Basic](assets/foto3.png)
 ![Screenshot Login Page Manual Creative](assets/foto1.png)
-(Silakan tambahkan screenshot halaman login versi manual di sini)
+
 
 ### Halaman Dashboard (Versi Manual - Dasar)
 <!-- Sisipkan screenshot halaman dashboard versi manual di sini. Contoh: -->
 ![Screenshot Dashboard Page Manual](assets/foto2.png)
-(Silakan tambahkan screenshot halaman dashboard versi manual di sini)
+
 
 
 ## Fitur Utama (Versi Manual)
